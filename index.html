@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara Studio | Premium 3D Experience</title>
+    <meta name="description" content="Sara Digital Studio - Elevating your moments with premium photography and 3D experiences.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Spline Viewer Component -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.72/build/spline-viewer.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="#home">SARA <span>STUDIO</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="mobile-only"><a href="https://api.whatsapp.com/send?phone=7338338233" class="btn btn-primary" style="color: white; margin-top: 20px;">Enquire Now</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://api.whatsapp.com/send?phone=7338338233" class="btn btn-outline">Enquire Now</a>
+                <button class="menu-toggle" id="menu-toggle">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spline Hero Section (Model Only) -->
+    <section id="home" class="spline-hero">
+        <spline-viewer url="https://prod.spline.design/HSPZ8tXNfTsdZCS2/scene.splinecode"></spline-viewer>
+        <div class="spline-overlay" style="pointer-events: none;"></div>
+    </section>
+
+    <section class="welcome-section">
+        <div class="container hero-content-3d">
+            <span class="badge">Interactive 3D Experience</span>
+            <h1>Welcome to <br>Sara Studio</h1>
+            <p>Elevating your moments with expert craftsmanship and future-ready technology.</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn btn-primary">Our Services</a>
+                <a href="https://api.whatsapp.com/send?phone=7338338233&text=Hi%20Sara%20Studio%2C%20I'm%20interested%20in%20your%20services." class="btn btn-outline">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section class="intro">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-item">
+                    <i data-lucide="camera"></i>
+                    <h3>Expert Craftsmanship</h3>
+                    <p>Over 15 years of professional experience in Riyadh.</p>
+                </div>
+                <div class="intro-item">
+                    <i data-lucide="package"></i>
+                    <h3>Premium Delivery</h3>
+                    <p>From our store to your door, fitting your lifestyle.</p>
+                </div>
+                <div class="intro-item">
+                    <i data-lucide="award"></i>
+                    <h3>Guaranteed Quality</h3>
+                    <p>Precise lighting and professional gear for every shot.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Tailored photography and printing solutions for every occasion.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="user-square-2"></i></div>
+                    <h3>Passport & Visa Photos</h3>
+                    <p>Perfect biometric photos with expert lighting. Guaranteed acceptance.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Passport%20Photos%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="heart"></i></div>
+                    <h3>Wedding Photography</h3>
+                    <p>Candid shots and artistic compositions to capture your love story.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Wedding%20Photography%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="users"></i></div>
+                    <h3>Portrait Photography</h3>
+                    <p>Professional indoor shoots with advanced lighting and backdrops.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Portrait%20Photography%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="baby"></i></div>
+                    <h3>Babies Photography</h3>
+                    <p>Capturing newborn yawns and sleepy smiles with soft lighting.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Babies%20Photography%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <!-- Adding other services too -->
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="frame"></i></div>
+                    <h3>Photo Framing</h3>
+                    <p>Transform cherished memories into beautifully framed artwork.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Photo%20Framing%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="cup-soda"></i></div>
+                    <h3>Cup & T-shirt Printing</h3>
+                    <p>Custom printing on mugs and t-shirts with high-quality designs.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Printing%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="trees"></i></div>
+                    <h3>Wood Photo Prints</h3>
+                    <p>Photos transferred onto wood for a vintage, rustic aesthetic.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Wood%20Print%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="video"></i></div>
+                    <h3>Professional Videography</h3>
+                    <p>High-quality video content for events and commercial productions.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Videography%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="book-open"></i></div>
+                    <h3>Wedding Albums</h3>
+                    <p>Elegantly designed albums to preserve your memories for generations.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Wedding%20Album%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="maximize"></i></div>
+                    <h3>Photo Enlargement</h3>
+                    <p>Premium large-format printing to turn memories into wall art.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Enlargement%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="palette"></i></div>
+                    <h3>Canvas Printing</h3>
+                    <p>Transform photos into gallery-quality canvas artwork.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Canvas%20Print%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i data-lucide="shirt"></i></div>
+                    <h3>Custom T-shirt Framing</h3>
+                    <p>Display your sentimental shirts as professional wall art.</p>
+                    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Shirt%20Framing%20Enquiry" class="book-link">Book Now <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Camera Feature -->
+    <section class="camera-feature">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Tech</h2>
+                <p>Interactive 3D preview of our professional gear.</p>
+            </div>
+            <div class="spline-feature-container" style="height: 500px; width: 100%; border-radius: 20px; overflow: hidden; background: #000; position: relative; margin: 40px 0; box-shadow: 0 20px 50px rgba(0,0,0,0.3);">
+                <spline-viewer url="https://prod.spline.design/LORPZD67ycO25IKJ/scene.splinecode" style="height: 100%; width: 100%;"></spline-viewer>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Client Testimonials</h2>
+                <p>What our clients say about our services.</p>
+            </div>
+            
+            <!-- Camera Model Near Reviews -->
+            <div class="camera-model-reviews">
+                <i data-lucide="camera" style="width: 80px; height: 80px; color: var(--primary); margin: 0 auto 30px; display: block; opacity: 0.5;"></i>
+                <p style="text-align: center; color: var(--text-muted); font-size: 0.8rem; margin-bottom: 40px;">Professional Mastery in Every Shot</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote"><i data-lucide="quote"></i></div>
+                    <p>"The photographer is very nice and accommodating. He is all smiles. The service was fast and efficient."</p>
+                    <div class="author">
+                        <h4>Jed Montemayor</h4>
+                        <span>Google Review</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote"><i data-lucide="quote"></i></div>
+                    <p>"Quick service, very patient photographer, one of the oldest studios in Riyadh."</p>
+                    <div class="author">
+                        <h4>Abdullah Bin Faisal</h4>
+                        <span>Long-time Client</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote"><i data-lucide="quote"></i></div>
+                    <p>"Great place for USA visa. They knew the requirements and they were open during the day."</p>
+                    <div class="author">
+                        <h4>Jose Junior</h4>
+                        <span>Riyadh Resident</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-box">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Ready to capture your next moment? Contact us today.</p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i data-lucide="map-pin"></i>
+                            <a href="https://maps.app.goo.gl/bTyoC3H8PzA4y4Lm7" target="_blank" class="map-link">RR Editing World - View on Google Maps</a>
+                        </div>
+                        <div class="info-item">
+                            <i data-lucide="phone"></i>
+                            <p>+966 5445 95 718</p>
+                        </div>
+                        <div class="info-item">
+                            <i data-lucide="mail"></i>
+                            <p>saramalaz289@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/saradigitalstudiomalaz/" target="_blank"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="ghost"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <h3 style="color: #2ecc71;">Sara Studio</h3>
+                    <p>Elevating your moments with premium photography.</p>
+                    <p style="margin-top: 10px; font-size: 0.9rem;">
+                        Design & Developed By <br>
+                        <a href="https://www.descomedia.com" target="_blank" style="color: #fff; text-decoration: underline;">www.descomedia.com</a>
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4 style="color: #2ecc71;">Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Tracker</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 style="color: #2ecc71;">Connect</h4>
+                    <ul>
+                        <li><a href="https://www.instagram.com/saradigitalstudiomalaz/" target="_blank">Instagram</a></li>
+                        <li><a href="#">Snapchat</a></li>
+                        <li><a href="#">facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sara Digital Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://api.whatsapp.com/send?phone=7338338233&text=Hi%2C%20I%20have%20an%20enquiry%20regarding%20your%20services." class="whatsapp-float" target="_blank">
+        <div class="whatsapp-tooltip">Chat with us! 🔥</div>
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Anti-Watermark Logic
+        window.onload = () => {
+            const hideWatermark = () => {
+                const viewers = document.querySelectorAll('spline-viewer');
+                viewers.forEach(viewer => {
+                    const shadowRoot = viewer.shadowRoot;
+                    if (shadowRoot) {
+                        const logo = shadowRoot.querySelector('#logo');
+                        if (logo) logo.style.display = 'none';
+                    }
+                });
+            };
+            // Run multiple times to ensure it catches the load
+            setInterval(hideWatermark, 100);
+        };
+    </script>
+</body>
+</html>
